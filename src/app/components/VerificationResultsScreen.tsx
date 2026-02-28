@@ -26,7 +26,7 @@ interface VerificationResultsScreenProps {
 export const VerificationResultsScreen = forwardRef<HTMLElement, VerificationResultsScreenProps>(
   ({ results, onVerifyAnother }, ref) => {
     const [animatedScore, setAnimatedScore] = useState(0);
-    const finalScore = results?.authenticity_score || 87;
+    const finalScore = results?.authenticity_score ?? 50;
     const isAuthentic = finalScore >= 70;
     const verdict = results?.verdict || (isAuthentic ? "AUTHENTIC" : "AI GENERATED");
 
