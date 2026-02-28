@@ -221,21 +221,21 @@ export const VerificationResultsScreen = forwardRef<HTMLElement, VerificationRes
     const metrics: MetricData[] = [
       {
         label: "AI Pattern Detection",
-        value: results?.ai_probability !== undefined ? Math.round(results.ai_probability) : 12,
+        value: results?.ai_probability !== undefined ? Math.round(results.ai_probability) : 50,
         description: results?.ai_probability !== undefined 
           ? (results.ai_probability > 50 ? "High AI fingerprint detected" : "Low AI fingerprint detected")
           : "Low AI fingerprint detected",
       },
       {
         label: "Source Credibility",
-        value: results?.source_credibility !== undefined ? Math.round(results.source_credibility) : 94,
+        value: results?.source_credibility !== undefined ? Math.round(results.source_credibility) : 50,
         description: results?.source_credibility !== undefined
           ? (results.source_credibility > 70 ? "Highly credible source patterns" : "Low credibility patterns")
           : "Highly credible source patterns",
       },
       {
         label: "Language Consistency",
-        value: results?.language_consistency !== undefined ? Math.round(results.language_consistency) : 88,
+        value: results?.language_consistency !== undefined ? Math.round(results.language_consistency) : 50,
         description: results?.language_consistency !== undefined
           ? (results.language_consistency > 70 ? "Natural language flow" : "Inconsistent language patterns")
           : "Natural language flow",
